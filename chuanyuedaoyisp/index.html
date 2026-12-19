@@ -1,0 +1,978 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>穿越到以sp为主的世界学校_星穹SP学院世界观设定_异世界穿越校园网文</title>
+<meta name="description" content="穿越到以sp为主的世界学校主题站，介绍星穹SP学院世界观、招生体系、课程试炼与角色档案，为异世界穿越校园网文提供完整设定参考。">
+<meta name="keywords" content="穿越到以sp为主的世界学校,星穹SP学院,异世界穿越校园,SP加护,校园试炼">
+<meta name="author" content="星穹SP学院世界观档案">
+<meta property="og:title" content="穿越到以sp为主的世界学校_星穹SP学院世界观设定_异世界穿越校园网文">
+<meta property="og:description" content="穿越到以sp为主的世界学校主题站，介绍星穹SP学院世界观、招生体系、课程试炼与角色档案。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#141a2e;
+  --ink-soft:#3a4560;
+  --paper:#f5f7fc;
+  --paper-2:#eef2fa;
+  --brand:#3b5bdb;
+  --brand-dark:#25389c;
+  --brand-soft:#dfe6fb;
+  --accent:#c2410c;
+  --accent-2:#0f9d8f;
+  --line:#cdd6ea;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(20,26,46,.10);
+  --shadow-sm:0 3px 12px rgba(20,26,46,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
+  outline:3px solid var(--accent-2);
+  outline-offset:2px;
+  border-radius:6px;
+}
+::selection{background:var(--brand);color:#fff;}
+
+.wrap{width:min(1200px,92vw);margin:0 auto;}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,247,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.12rem;font-weight:800;letter-spacing:.5px;color:var(--ink);
+}
+.logo:hover{text-decoration:none;}
+.logo-mark{
+  width:38px;height:38px;flex:0 0 38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--accent-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:var(--shadow-sm);
+}
+.logo small{display:block;font-size:.66rem;font-weight:500;color:var(--ink-soft);letter-spacing:1.4px;}
+
+.nav-toggle{
+  display:none;
+  background:var(--white);border:1px solid var(--line);
+  color:var(--ink);border-radius:10px;padding:.5rem .8rem;
+  font-size:.9rem;cursor:pointer;font-weight:600;
+}
+.main-nav ul{
+  display:flex;gap:.15rem;list-style:none;margin:0;padding:0;
+}
+.main-nav a{
+  display:block;padding:.5rem .78rem;border-radius:9px;
+  font-size:.93rem;font-weight:600;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#1b2550 0%,#2b3d86 48%,#0f6f74 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(255,255,255,.22),transparent 46%),
+             radial-gradient(circle at 12% 92%,rgba(194,65,12,.28),transparent 45%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.05fr .95fr;
+  gap:2.4rem;align-items:center;
+  padding:4.4rem 0 4rem;
+}
+.hero h1{
+  font-size:clamp(1.75rem,4.4vw,3rem);
+  line-height:1.28;margin:0 0 1rem;font-weight:800;
+  letter-spacing:-.5px;
+}
+.hero h1 span{color:#ffd9a8;}
+.hero-lead{font-size:1.05rem;color:#dfe6fb;margin:0 0 1.6rem;max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:11px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px);}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(194,65,12,.35);}
+.btn-primary:hover{background:#a8380a;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:2.2rem;
+}
+.stat{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:12px;padding:.85rem .9rem;
+}
+.stat b{display:block;font-size:1.32rem;color:#ffd9a8;line-height:1.3;}
+.stat span{font-size:.8rem;color:#cfd8f5;}
+.hero-figure{position:relative;}
+.hero-figure img{
+  border-radius:18px;box-shadow:0 22px 50px rgba(6,10,25,.42);
+  border:1px solid rgba(255,255,255,.28);
+  aspect-ratio:4/3;object-fit:cover;
+}
+.hero-figure figcaption{
+  position:absolute;left:14px;bottom:14px;right:14px;
+  background:rgba(15,20,40,.72);border:1px solid rgba(255,255,255,.2);
+  padding:.6rem .85rem;border-radius:10px;font-size:.8rem;color:#e4eaff;
+  backdrop-filter:blur(6px);
+}
+
+/* ===== Section base ===== */
+section{padding:3.6rem 0;}
+.sec-head{max-width:52rem;margin-bottom:2rem;}
+.eyebrow{
+  display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:2px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.4rem;
+}
+.sec-head h2{
+  font-size:clamp(1.4rem,2.9vw,2.05rem);margin:.1rem 0 .7rem;font-weight:800;line-height:1.35;
+}
+.sec-head p{margin:0;color:var(--ink-soft);font-size:.98rem;}
+.alt-bg{background:var(--paper-2);}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow-sm);padding:1.4rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand);}
+
+/* ===== Intro grid ===== */
+.intro-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.2rem;}
+.intro-grid .card h3{margin:.1rem 0 .6rem;font-size:1.08rem;color:var(--brand-dark);}
+.intro-grid .card p{margin:0;font-size:.94rem;color:var(--ink-soft);}
+.intro-grid .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:1.2rem;font-weight:800;margin-bottom:.8rem;
+}
+
+/* ===== Curriculum ===== */
+.course-layout{display:grid;grid-template-columns:1.15fr .85fr;gap:1.8rem;align-items:start;}
+.course-tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem;}
+.tab-btn{
+  background:var(--white);border:1px solid var(--line);color:var(--ink-soft);
+  padding:.48rem 1rem;border-radius:999px;font-size:.88rem;font-weight:700;cursor:pointer;
+  transition:all .2s;
+}
+.tab-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.tab-btn[aria-selected="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.course-panel{display:none;}
+.course-panel.active{display:block;animation:fade .28s ease;}
+@keyframes fade{from{opacity:0;transform:translateY(6px);}to{opacity:1;transform:none;}}
+.course-panel h3{margin:.2rem 0 .5rem;font-size:1.16rem;color:var(--brand-dark);}
+.course-panel p{margin:0 0 .9rem;font-size:.95rem;color:var(--ink-soft);}
+.course-panel ul{margin:0;padding-left:1.15rem;font-size:.93rem;color:var(--ink-soft);}
+.course-panel li{margin-bottom:.35rem;}
+.course-side img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:3/4;object-fit:cover;}
+.course-side figcaption{font-size:.82rem;color:var(--ink-soft);margin-top:.6rem;}
+
+/* ===== Filter & Cards ===== */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.4rem;
+}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:420px;}
+.search-box input{
+  flex:1;padding:.62rem .9rem;border-radius:10px;border:1px solid var(--line);
+  background:var(--white);font-size:.93rem;color:var(--ink);
+}
+.search-box input::placeholder{color:#8b96b0;}
+.search-box button{
+  padding:.62rem 1.05rem;border-radius:10px;border:1px solid var(--brand);
+  background:var(--brand);color:#fff;font-weight:700;font-size:.9rem;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-dark);}
+.chip-row{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{
+  padding:.4rem .85rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--white);color:var(--ink-soft);font-size:.85rem;font-weight:700;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);}
+.filter-status{font-size:.85rem;color:var(--ink-soft);margin:0 0 1rem;}
+.char-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.2rem;}
+.char-card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.char-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand);}
+.char-card img{aspect-ratio:16/10;object-fit:cover;}
+.char-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.char-body h3{margin:0;font-size:1.02rem;color:var(--brand-dark);}
+.char-tags{display:flex;flex-wrap:wrap;gap:.35rem;}
+.tag{
+  font-size:.72rem;font-weight:700;padding:.16rem .55rem;border-radius:6px;
+  background:var(--brand-soft);color:var(--brand-dark);
+}
+.tag.alt{background:#fdf0e6;color:var(--accent);}
+.char-body p{margin:0;font-size:.88rem;color:var(--ink-soft);flex:1;}
+.char-actions{display:flex;gap:.5rem;align-items:center;margin-top:.3rem;}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.3rem;font-size:.82rem;font-weight:700;
+  background:#f3f6fd;border:1px solid var(--line);color:var(--ink-soft);
+  padding:.36rem .7rem;border-radius:8px;cursor:pointer;transition:all .18s;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.act-btn.liked{background:#fdecec;border-color:#e8a5a5;color:#b42323;}
+.act-btn.saved{background:#e9f7f4;border-color:#7fcbc0;color:#0b7a6d;}
+.empty-note{
+  display:none;padding:2rem 1rem;text-align:center;color:var(--ink-soft);
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--white);
+}
+.empty-note.show{display:block;}
+
+/* ===== Timeline ===== */
+.timeline{position:relative;padding-left:1.9rem;border-left:2px solid var(--line);}
+.timeline-item{position:relative;padding-bottom:1.6rem;}
+.timeline-item:last-child{padding-bottom:0;}
+.timeline-item::before{
+  content:"";position:absolute;left:-2.42rem;top:.35rem;width:14px;height:14px;
+  border-radius:50%;background:var(--white);border:3px solid var(--brand);
+}
+.timeline-item h3{margin:0 0 .3rem;font-size:1.05rem;color:var(--brand-dark);}
+.timeline-item time{display:block;font-size:.8rem;letter-spacing:.5px;color:var(--accent);font-weight:800;margin-bottom:.25rem;}
+.timeline-item p{margin:0;font-size:.93rem;color:var(--ink-soft);}
+
+/* ===== FAQ ===== */
+.faq-list{display:grid;gap:.8rem;max-width:60rem;}
+details.faq{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;
+  padding:.2rem 1.1rem;box-shadow:var(--shadow-sm);transition:border-color .2s;
+}
+details.faq[open]{border-color:var(--brand);}
+details.faq summary{
+  cursor:pointer;font-weight:700;font-size:.98rem;padding:.85rem 0;
+  color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:1rem;
+}
+details.faq summary::-webkit-details-marker{display:none;}
+details.faq summary::after{
+  content:"＋";color:var(--brand);font-weight:800;flex:0 0 auto;transition:transform .2s;
+}
+details.faq[open] summary::after{content:"－";}
+details.faq .faq-answer{padding:0 0 .95rem;font-size:.93rem;color:var(--ink-soft);margin:0;}
+
+/* ===== CTA ===== */
+.cta{
+  background:linear-gradient(120deg,#25389c,#0f6f74);
+  color:#fff;border-radius:20px;padding:2.4rem;margin:1rem 0 0;
+  display:grid;grid-template-columns:1.2fr auto;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.cta h2{margin:0 0 .5rem;font-size:1.45rem;}
+.cta p{margin:0;color:#d5ddf8;font-size:.95rem;}
+.cta-btns{display:flex;flex-wrap:wrap;gap:.7rem;}
+.cta .btn-ghost{background:rgba(255,255,255,.14);}
+
+/* ===== Footer ===== */
+.site-footer{background:#121829;color:#c3cce4;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+.site-footer p{margin:0 0 .7rem;font-size:.88rem;color:#a9b4d0;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:.45rem;font-size:.88rem;}
+.site-footer a{color:#c3cce4;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.8rem;color:#8e9ab8;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* ===== Floating ===== */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:var(--white);color:var(--brand-dark);font-size:1.1rem;font-weight:800;
+  box-shadow:var(--shadow);cursor:pointer;opacity:0;visibility:hidden;transition:all .25s;
+}
+.to-top.show{opacity:1;visibility:visible;}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#121a33;color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.88rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;
+  transition:all .28s;z-index:80;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:3rem 0;}
+  .course-layout{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem;}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--white);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:.6rem 4vw 1rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.1rem;}
+  .main-nav a{padding:.7rem .8rem;font-size:.95rem;border-radius:8px;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  section{padding:2.6rem 0;}
+  .footer-grid{grid-template-columns:1fr;}
+  .char-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:520px){
+  body{font-size:.97rem;}
+  .char-grid{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr;}
+  .search-box{max-width:none;}
+  .cta{padding:1.6rem;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"穿越到以SP为主的世界学校",
+  "url":"https://sp-school.example.com/",
+  "description":"穿越到以sp为主的世界学校主题站点，收录星穹SP学院的世界观设定、招生体系、课程试炼与角色档案。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"星穹SP学院世界观档案",
+    "url":"https://sp-school.example.com/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://sp-school.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="穿越到以SP为主的世界学校 首页">
+      <span class="logo-mark" aria-hidden="true">SP</span>
+      <span>穿越到以SP为主的世界学校<small>星穹 SP 学院世界观档案</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#world">世界观</a></li>
+        <li><a href="#curriculum">课程试炼</a></li>
+        <li><a href="#roster">角色档案</a></li>
+        <li><a href="#calendar">学年日历</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <p class="eyebrow" style="color:#ffd9a8">异界设定 · 校园流</p>
+        <h1 id="hero-title">穿越到以SP为主的世界学校，<br><span>你会在星穹SP学院经历什么？</span></h1>
+        <p class="hero-lead">在这里，SP 加护是每个人与生俱来的“第二把钥匙”。星穹SP学院每年从十六个街区招收新生，入学第一课不是背条例，而是站在试炼场上，让加护替你说话。本文从世界观、招生体系、课程试炼到角色档案，完整呈现这个被误读已久的校园。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#roster">查看角色档案</a>
+          <a class="btn btn-ghost" href="#curriculum">了解课程层级</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>16 街区</b><span>覆盖全部中庭与湾岸生源</span></div>
+          <div class="stat"><b>4 阶 SP</b><span>从试炼生到镇守使</span></div>
+          <div class="stat"><b>7 册学籍</b><span>每日更新试炼记录</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1100&q=70" alt="星穹SP学院主教学楼与钟楼在中庭晨雾中的俯瞰景象">
+        <figcaption>星穹SP学院 · 钟楼中庭，加护显影的第一现场</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Worldview -->
+  <section id="world" aria-labelledby="world-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">第一章 · 世界</span>
+        <h2 id="world-title">这个世界为什么以 SP 为轴心</h2>
+        <p>在星穹SP学院所在的城市，人们的日常口语里很少出现“运气”这个词，取而代之的是 SP——Sovereign Potential，也就是俗称的加护值。它决定一个人能在试炼中承受多强的压力、在公开赛场上能站多久，也决定一座街区需要配置多少名守夜人。</p>
+      </div>
+      <div class="intro-grid">
+        <article class="card">
+          <div class="icon" aria-hidden="true">S</div>
+          <h3>SP 是第二把钥匙</h3>
+          <p>每个人出生时会在掌侧留下极淡的纹路，称作显影痕。学院入学体检会用显影仪读取它，得到初始 SP 等级。等级低并不等于没有出路，只是需要更多次数的试炼累积。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">P</div>
+          <h3>加护的四种属性</h3>
+          <p>学院将加护归为锐、韧、衡、映四型。锐型偏输出，韧型偏承压，衡型用于调度与判断，映型擅长读取对方的加护波动。四型之间没有高低，只有配合。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">初</div>
+          <h3>穿越者的身份空白</h3>
+          <p>被卷入这个世界的新生，显影痕往往是空白的。空白痕在学院里被称作“未定页”，可以经由试炼向任意属性偏移，因此既被看重，也被时刻提防。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">夜</div>
+          <h3>街区守夜制度</h3>
+          <p>太阳落山后，城市的十二座钟楼会依次点亮，守夜人按街区轮值。学院高年级生通过考核即可编入守夜名单，这是每个学生的现实目标，也是试炼赛道的准入门槛。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">衡</div>
+          <h3>加护不是消耗品</h3>
+          <p>外界常误以为 SP 用一次少一次。事实上，加护在稳定状态下会缓慢回升，真正被消耗的是使用者的注意力与判断力，这也是学院把“余量管理”设成本科必修的原因。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">校</div>
+          <h3>学院的双重身份</h3>
+          <p>星穹SP学院既是全日制学校，也是全城的加护档案中心。学生的每次试炼数据都会写入学籍册，成为街区调度与守夜排班的依据。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Curriculum -->
+  <section id="curriculum" class="alt-bg" aria-labelledby="curriculum-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">第二章 · 课程</span>
+        <h2 id="curriculum-title">四级试炼体系：从试炼生到镇守使</h2>
+        <p>穿越到以SP为主的世界学校之后，最需要适应的不是课表，而是每学期的试炼节奏。星穹SP学院把四个学年拆成四级试炼，每一级都有明确的加护门槛与结业形式。</p>
+      </div>
+      <div class="course-layout">
+        <div>
+          <div class="course-tabs" role="tablist" aria-label="试炼层级">
+            <button class="tab-btn" role="tab" aria-selected="true" aria-controls="panel-1" id="tab-1">一阶 · 试炼生</button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-2" id="tab-2">二阶 · 见习官</button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-3" id="tab-3">三阶 · 调律者</button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-4" id="tab-4">四阶 · 镇守使</button>
+          </div>
+          <div class="course-panel active" id="panel-1" role="tabpanel" aria-labelledby="tab-1">
+            <h3>一阶 · 试炼生：学会被看见</h3>
+            <p>新生入学的前半学年统一为一阶。课程以显影痕稳定和基础余量管理为主，每周三在钟楼中庭进行一轮公开试炼。这一阶段的核心任务是让加护在压力下保持形状，而不是急着提升数值。</p>
+            <ul>
+              <li>必修：加护显影基础、余量管理、中庭队列礼仪</li>
+              <li>试炼形式：三人一组，轮换承压位，记录形状偏移</li>
+              <li>结业标准：连续三次试炼形状不散，且余量不低于四成</li>
+            </ul>
+          </div>
+          <div class="course-panel" id="panel-2" role="tabpanel" aria-labelledby="tab-2">
+            <h3>二阶 · 见习官：学会配合</h3>
+            <p>升入二阶后，学生开始进入街区见习，跟随守夜人完成巡线与登记。这一阶的重点从“稳定自己的加护”转向“读懂队友的加护”，衡型学生在这里第一次真正被需要。</p>
+            <ul>
+              <li>必修：街区巡线实务、双人协同、夜间调度读表</li>
+              <li>试炼形式：六人半场，模拟街区突发处置</li>
+              <li>结业标准：主导一次完整巡线段，且无登记遗漏</li>
+            </ul>
+          </div>
+          <div class="course-panel" id="panel-3" role="tabpanel" aria-labelledby="tab-3">
+            <h3>三阶 · 调律者：学会取舍</h3>
+            <p>三阶学生开始进入学院的核心任务区——调律楼。这里的试炼不再有标准答案，出现冲突时必须在极短时间内决定先保住哪一侧的余量。学院相信，取舍能力比数值更接近真正的守夜人。</p>
+            <ul>
+              <li>必修：调律楼模拟、冲突裁决、加护损伤评估</li>
+              <li>试炼形式：无固定编组，随机抽取对手与地形</li>
+              <li>结业标准：完成一次高负载模拟并提交复盘卷宗</li>
+            </ul>
+          </div>
+          <div class="course-panel" id="panel-4" role="tabpanel" aria-labelledby="tab-4">
+            <h3>四阶 · 镇守使：学会托付</h3>
+            <p>四阶是星穹SP学院的最高学年，学生被授予镇守使的临时称号，负责一整条街区的夜间秩序。镇守使的考核不由教师给出，而由街区居民在学年末的评议会上共同决定。</p>
+            <ul>
+              <li>必修：街区统筹、应急接管、学籍册终审</li>
+              <li>试炼形式：全街区实景，连续七夜不轮换</li>
+              <li>结业标准：街区零重大事故，且有居民联名评议通过</li>
+            </ul>
+          </div>
+        </div>
+        <figure class="course-side">
+          <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=900&q=70" alt="星穹SP学院学生在调律楼内进行加护试炼与记录的场景">
+          <figcaption>调律楼 · 三阶试炼现场，学生的加护曲线被同步投影到学籍册</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Roster -->
+  <section id="roster" aria-labelledby="roster-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">第三章 · 人物</span>
+        <h2 id="roster-title">角色档案：谁在学院里等你</h2>
+        <p>以下是星穹SP学院当前学年在册的部分学生与教师。每条档案都标明了加护属性与年级，可点击收藏、点赞，也可以用搜索框按姓名或属性筛选。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="charSearch" placeholder="搜索姓名、属性或关键词…" aria-label="搜索角色档案">
+          <button type="button" id="charSearchBtn">搜索</button>
+        </div>
+        <div class="chip-row" id="chipRow" role="group" aria-label="按加护属性筛选">
+          <button class="chip" data-filter="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="锐型" aria-pressed="false">锐型</button>
+          <button class="chip" data-filter="韧型" aria-pressed="false">韧型</button>
+          <button class="chip" data-filter="衡型" aria-pressed="false">衡型</button>
+          <button class="chip" data-filter="映型" aria-pressed="false">映型</button>
+          <button class="chip" data-filter="未定页" aria-pressed="false">未定页</button>
+        </div>
+      </div>
+      <p class="filter-status" id="filterStatus">当前显示 8 位在册人物。</p>
+
+      <div class="char-grid" id="charGrid">
+
+        <article class="char-card" data-tags="未定页 一阶 穿越 新生">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=700&q=70" alt="一阶试炼生沈知遥在学院走廊手持显影仪的形象">
+          <div class="char-body">
+            <h3>沈知遥</h3>
+            <div class="char-tags"><span class="tag">未定页</span><span class="tag alt">一阶 · 试炼生</span></div>
+            <p>入学体检时显影痕完全空白，被分到最不被看好的试炼组。她的加护第一次显形是在暴雨夜的中庭，形态是一枚缓慢旋转的环。</p>
+            <div class="char-actions">
+              <button class="act-btn like-btn" type="button">♡ <span class="like-count">126</span></button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="char-card" data-tags="锐型 三阶 纪律委员">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=70" alt="三阶调律者顾行舟站在钟楼中庭巡视队列的形象">
+          <div class="char-body">
+            <h3>顾行舟</h3>
+            <div class="char-tags"><span class="tag">锐型</span><span class="tag alt">三阶 · 调律者</span></div>
+            <p>锐型加护的典型代表，出刀极快，但向来不主张硬拼。作为纪律委员，他坚持在每场试炼前先讲清规则。</p>
+            <div class="char-actions">
+              <button class="act-btn like-btn" type="button">♡ <span class="like-count">241</span></button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="char-card" data-tags="韧型 二阶 守夜 见习">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=70" alt="二阶见习官黎晚晴在海湾街区夜巡时检查街灯的形象">
+          <div class="char-body">
+            <h3>黎晚晴</h3>
+            <div class="char-tags"><span class="tag">韧型</span><span class="tag alt">二阶 · 见习官</span></div>
+            <p>韧型加护让她能在巡线中长时间维持稳定输出。她的登记册写得极细，连街灯闪烁的间隔时间都要记下来。</p>
+            <div class="char-actions">
+              <button class="act-btn like-btn" type="button">♡ <span class="like-count">198</span></button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="char-card" data-tags="衡型 教师 调度">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=70" alt="学院调度课教师陆云慎在调度室查看街区排班表的形象">
+          <div class="char-body">
+            <h3>陆云慎</h3>
+            <div class="char-tags"><span class="tag">衡型</span><span class="tag alt">教师 · 调度课</span></div>
+            <p>负责全城排班的调度课教师。他很少提高音量，却能让整间调度室安静下来，是学生们最怕也最信的人。</p>
+            <div class="char-actions">
+              <button class="act-btn like-btn" type="button">♡ <span class="like-count">317</span></button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="char-card" data-tags="映型 一阶 情报 图书室">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=70" alt="映型一阶学生苏砚在白塔图书室翻阅学籍册的形象">
+          <div class="char-body">
+            <h3>苏砚</h3>
+            <div class="char-tags"><span class="tag">映型</span><span class="tag alt">一阶 · 试炼生</span></div>
+            <p>映型加护能读出他人的加护波动。她常驻白塔图书室，靠整理旧学籍册换取查阅权限，对学院的旧事知道得比教师还多。</p>
+            <div class="char-actions">
+              <button class="act-btn like-btn" type="button">♡ <span class="like-count">164</span></button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="char-card" data-tags="锐型 四阶 镇守使 湾岸">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=700&q=70" alt="四阶镇守使祝昀在湾岸街区执行夜间统筹的形象">
+          <div class="char-body">
+            <h3>祝昀</h3>
+            <div class="char-tags"><span class="tag">锐型</span><span class="tag alt">四阶 · 镇守使</span></div>
+            <p>本学年湾岸街区的镇守使。她的加护峰值常年维持在极高区间，但她最常被提起的是“从不让新人单独面对突发状况”。</p>
+            <div class="char-actions">
+              <button class="act-btn like-btn" type="button">♡ <span class="like-count">289</span></button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="char-card" data-tags="衡型 二阶 记录 学籍册">
+          <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=700&q=70" alt="衡型二阶学生陈叙在白塔档案架前整理学籍册的形象">
+          <div class="char-body">
+            <h3>陈叙</h3>
+            <div class="char-tags"><span class="tag">衡型</span><span class="tag alt">二阶 · 见习官</span></div>
+            <p>学籍册管理员助手，负责把每次试炼的数据誊写归档。他相信记录本身就是一种加护，因为它让判断有据可依。</p>
+            <div class="char-actions">
+              <button class="act-btn like-btn" type="button">♡ <span class="like-count">112</span></button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="char-card" data-tags="映型 未定页 一阶 新生 穿越">
+          <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=700&q=70" alt="一阶新生乔璃在钟楼中庭等待加护显影测试的形象">
+          <div class="char-body">
+            <h3>乔璃</h3>
+            <div class="char-tags"><span class="tag">未定页</span><span class="tag alt">一阶 · 试炼生</span></div>
+            <p>与沈知遥同组的另一位空白痕持有者。她的显影痕在第一次试炼中短暂显为映型，之后又退回空白，成为学院长期观察的样本。</p>
+            <div class="char-actions">
+              <button class="act-btn like-btn" type="button">♡ <span class="like-count">205</span></button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有找到匹配的人物档案，试试其他关键词，例如“锐型”“一阶”或“镇守使”。</p>
+    </div>
+  </section>
+
+  <!-- Calendar -->
+  <section id="calendar" class="alt-bg" aria-labelledby="calendar-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">第四章 · 时间线</span>
+        <h2 id="calendar-title">学年日历：试炼从哪里开始</h2>
+        <p>星穹SP学院的学年与城市的钟楼节律同步。以下时间线整理了从开学到学年评议的关键节点，供穿越者提前熟悉节奏。</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <time>九月 · 开学周</time>
+          <h3>显影仪体检与分组</h3>
+          <p>全体新生在钟楼中庭完成显影痕读取，随后按四型与空白痕混合编组。空白痕学生不会被单独隔离，但要接受每日一次的形状记录。</p>
+        </div>
+        <div class="timeline-item">
+          <time>十月 · 首轮公开试炼</time>
+          <h3>三人承压轮换</h3>
+          <p>一阶学生第一次面对公开观众。试炼成绩不看数值高低，只看加护形状是否完整。许多日后成名的调律者，都在这一轮里姿态狼狈。</p>
+        </div>
+        <div class="timeline-item">
+          <time>十二月 · 街区见习</time>
+          <h3>跟随守夜人巡线</h3>
+          <p>二阶学生进入街区，从最基础的街灯登记做起。这一阶段常被称作“磨耐心的月份”，因为真正的调度经验往往来自无数琐碎记录。</p>
+        </div>
+        <div class="timeline-item">
+          <time>三月 · 调律楼开放</time>
+          <h3>无标准答案的试炼</h3>
+          <p>三阶学生进入调律楼接受高负载模拟。地形、对手与目标全部随机，唯一稳定的变量是学生自己。结业卷宗是这一阶段最重要的成果。</p>
+        </div>
+        <div class="timeline-item">
+          <time>六月 · 镇守使评议</time>
+          <h3>街区居民联名</h3>
+          <p>四阶学生连续七夜负责同一街区，学年末由居民评议决定是否授予镇守使称号。学院的教师只负责记录，不参与投票。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">第五章 · 问答</span>
+        <h2 id="faq-title">关于这个世界学校的常见疑问</h2>
+        <p>以下问答整理自新生的入学申请与街区居民的来信，点击问题即可展开。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>SP 等级低的人还有机会成为镇守使吗？</summary>
+          <p class="faq-answer">有机会。星穹SP学院从未把初始等级作为晋升的唯一门槛。学院更看重余量管理的稳定性与冲突中的判断力，历届镇守使里也有初始等级偏低、靠长期试炼积累上来的学生。</p>
+        </details>
+        <details class="faq">
+          <summary>空白痕（未定页）为什么会被长期观察？</summary>
+          <p class="faq-answer">因为未定页可以向任意属性偏移，形态不稳定，意味着潜力无法被提前估算。学院需要足够多的试炼数据去判断它最终会固定成哪一型，以免在街区调度中出现误判。</p>
+        </details>
+        <details class="faq">
+          <summary>加护使用过度会留下永久损伤吗？</summary>
+          <p class="faq-answer">短期过载会带来形状偏移与注意力涣散，大多数情况在充分休息后可恢复。真正需要注意的是反复过载导致显影痕边缘模糊，这时学院会暂停该学生的试炼资格。</p>
+        </details>
+        <details class="faq">
+          <summary>四型加护之间是否存在克制关系？</summary>
+          <p class="faq-answer">存在偏向，但没有绝对克制。锐型对韧型往往难以速决，衡型擅长打断节奏，映型在信息不对称时优势明显。学院的编组原则是让不同属性互补，而非寻找“最强组合”。</p>
+        </details>
+        <details class="faq">
+          <summary>穿越者可以直接申请高阶试炼吗？</summary>
+          <p class="faq-answer">不能。无论掌握多少外界知识，学院都要求从一阶开始。原因很实际：未定页学生的加护尚未成形，跳过基础阶段只会增加街区风险。例外情况只在应急接管时出现。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="cta-title">把这份设定带走</h2>
+          <p>复制本页链接，分享给你的创作伙伴；或在留言里写下你设想的加护属性与入学试炼。星穹SP学院的故事，还在等人补完。</p>
+        </div>
+        <div class="cta-btns">
+          <button class="btn btn-primary" type="button" id="copyLinkBtn">复制链接</button>
+          <button class="btn btn-ghost" type="button" id="shareBtn">分享提示</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>穿越到以SP为主的世界学校</h3>
+        <p>星穹SP学院世界观档案，收录加护体系、四级试炼、角色档案与学年日历，供异世界穿越校园题材的阅读与创作参考。</p>
+        <p>更新于 2026 年 12 月 3 日 · 持续修订中</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#world">世界观与 SP 体系</a></li>
+          <li><a href="#curriculum">四级试炼课程</a></li>
+          <li><a href="#roster">角色档案与筛选</a></li>
+          <li><a href="#calendar">学年日历时间线</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关关键词</h3>
+        <ul>
+          <li>星穹SP学院</li>
+          <li>异世界穿越校园</li>
+          <li>SP加护体系设定</li>
+          <li>校园试炼与守夜制度</li>
+          <li>镇守使晋升考核</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 星穹SP学院世界观档案 · 文字设定为原创构想</span>
+      <span>穿越到以SP为主的世界学校，从这里开始熟悉规则。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function () {
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A' && window.innerWidth <= 768) {
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 课程标签切换 ---------- */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab-btn'));
+  var panels = Array.prototype.slice.call(document.querySelectorAll('.course-panel'));
+  tabs.forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      tabs.forEach(function (t) { t.setAttribute('aria-selected', 'false'); });
+      panels.forEach(function (p) { p.classList.remove('active'); });
+      tab.setAttribute('aria-selected', 'true');
+      var target = document.getElementById(tab.getAttribute('aria-controls'));
+      if (target) { target.classList.add('active'); }
+    });
+  });
+
+  /* ---------- 角色筛选与搜索 ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.char-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('charSearch');
+  var searchBtn = document.getElementById('charSearchBtn');
+  var statusEl = document.getElementById('filterStatus');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = '全部';
+
+  function applyFilter() {
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function (card) {
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchFilter = (currentFilter === '全部') || tags.indexOf(currentFilter.toLowerCase()) !== -1;
+      var matchQuery = q === '' || tags.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var show = matchFilter && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if (show) { visible++; }
+    });
+    statusEl.textContent = '当前显示 ' + visible + ' 位在册人物。';
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) { c.setAttribute('aria-pressed', 'false'); });
+      chip.setAttribute('aria-pressed', 'true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', function () {
+    applyFilter();
+    if (cards.filter(function (c) { return c.style.display !== 'none'; }).length === 0) {
+      showToast('没有匹配结果，请更换关键词');
+    } else {
+      showToast('筛选完成');
+    }
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') { e.preventDefault(); searchBtn.click(); }
+  });
+
+  /* ---------- 点赞与收藏 ---------- */
+  cards.forEach(function (card) {
+    var likeBtn = card.querySelector('.like-btn');
+    var saveBtn = card.querySelector('.save-btn');
+    if (likeBtn) {
+      likeBtn.addEventListener('click', function () {
+        var countEl = likeBtn.querySelector('.like-count');
+        var num = parseInt(countEl.textContent, 10) || 0;
+        if (likeBtn.classList.contains('liked')) {
+          likeBtn.classList.remove('liked');
+          countEl.textContent = String(num - 1);
+          likeBtn.innerHTML = '♡ <span class="like-count">' + (num - 1) + '</span>';
+          showToast('已取消点赞');
+        } else {
+          likeBtn.classList.add('liked');
+          countEl.textContent = String(num + 1);
+          likeBtn.innerHTML = '♥ <span class="like-count">' + (num + 1) + '</span>';
+          likeBtn.classList.add('liked');
+          showToast('已为该档案点赞');
+        }
+        // 重新绑定里层 span 后仍保留事件在按钮上，无需重绑
+      });
+    }
+    if (saveBtn) {
+      saveBtn.addEventListener('click', function () {
+        var on = saveBtn.classList.toggle('saved');
+        saveBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+        showToast(on ? '已加入收藏夹' : '已取消收藏');
+      });
+    }
+  });
+
+  /* ---------- 复制链接 ---------- */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click', function () {
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () {
+        showToast('链接已复制，可以分享给伙伴了');
+      }).catch(function () {
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('链接已复制，可以分享给伙伴了');
+      } catch (err) {
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- 分享提示 ---------- */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function () {
+    if (navigator.share) {
+      navigator.share({
+        title: '穿越到以SP为主的世界学校',
+        text: '星穹SP学院世界观档案：加护体系、四级试炼与角色档案。',
+        url: window.location.href
+      }).then(function () {
+        showToast('感谢分享');
+      }).catch(function () {});
+    } else {
+      showToast('可复制链接后通过社交平台分享');
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 420) {
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+})();
+</script>
+</body>
+</html>
