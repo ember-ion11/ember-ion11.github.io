@@ -1,0 +1,731 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>虫族之灌满军雌_军雌设定解析_虫族文创作指南</title>
+<meta name="description" content="虫族之灌满军雌专题站，梳理军雌力量来源、虫族设定体系与故事创作手法，提供人物设定参考、情节解析与读者讨论，帮助读者理解虫族之灌满军雌的核心魅力。">
+<meta name="keywords" content="虫族之灌满军雌,军雌设定,虫族文,虫族力量体系,军雌角色">
+<meta name="author" content="虫族之灌满军雌专题站">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="虫族之灌满军雌_军雌设定解析_虫族文创作指南">
+<meta property="og:description" content="从力量来源到角色弧光，系统梳理虫族之灌满军雌的世界观、人物关系与写作技巧。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6f6a;
+  --brand-dark:#1c4a46;
+  --brand-light:#e8f3f1;
+  --accent:#c2703a;
+  --accent-light:#fdf1e7;
+  --ink:#1d2b2a;
+  --ink-soft:#4a5c5a;
+  --line:#d6e4e1;
+  --bg:#f5faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(28,74,70,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
+  outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;
+}
+::selection{background:var(--brand);color:#fff;}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(245,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;letter-spacing:.5px;color:var(--brand-dark);}
+.logo-mark{
+  width:2.2rem;height:2.2rem;flex:0 0 auto;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-dark));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:700;
+}
+.logo small{display:block;font-weight:500;font-size:.68rem;color:var(--ink-soft);letter-spacing:1px;}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .75rem;font-size:.9rem;color:var(--brand-dark);cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;align-items:center;}
+.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;font-size:.92rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);}
+.main-nav a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 500px at 80% -10%,rgba(47,111,106,.20),transparent 60%),
+    linear-gradient(160deg,#ffffff 0%,#eef7f5 60%,#e3f0ee 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;
+  padding:3.6rem 0 3.2rem;
+}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--brand);
+  background:var(--brand-light);padding:.3rem .8rem;border-radius:999px;font-weight:700;
+}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:.5px;}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{font-size:1.02rem;color:var(--ink-soft);margin:0 0 1.4rem;max-width:36em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.95rem;font-weight:600;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,111,106,.28);}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{background:var(--accent-light);border-color:var(--accent);color:var(--accent);transform:translateY(-2px);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem;}
+.hero-stats div{min-width:86px;}
+.hero-stats strong{display:block;font-size:1.4rem;color:var(--brand-dark);line-height:1.2;}
+.hero-stats span{font-size:.8rem;color:var(--ink-soft);}
+.hero-art{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);
+  background:#fff;
+}
+.hero-art img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-art figcaption{font-size:.78rem;color:var(--ink-soft);padding:.6rem .9rem;background:#fff;}
+
+/* sections */
+section{padding:3.2rem 0;}
+.section-head{max-width:64rem;margin-bottom:1.8rem;}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.9rem);margin:.4rem 0 .5rem;line-height:1.35;
+}
+.section-head p{color:var(--ink-soft);margin:0;}
+.tag-line{font-size:.78rem;letter-spacing:2px;color:var(--accent);font-weight:700;}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand);}
+.card h3{margin:.2rem 0 .5rem;font-size:1.05rem;color:var(--brand-dark);}
+.card p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+.card .num{
+  font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:1px;
+  display:inline-block;margin-bottom:.35rem;
+}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);}
+.split h2{margin-top:.4rem;}
+.split ul{padding-left:1.1rem;color:var(--ink-soft);font-size:.95rem;}
+.split li{margin-bottom:.5rem;}
+
+/* filter + list */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem .95rem;border-radius:999px;font-size:.85rem;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;
+}
+.search-box input{border:0;outline:0;font-size:.88rem;width:15rem;background:transparent;color:var(--ink);}
+.search-box input::placeholder{color:#93a5a2;}
+.result-tip{font-size:.82rem;color:var(--ink-soft);margin:0 0 1rem;}
+
+.entry{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;display:flex;flex-direction:column;gap:.6rem;
+  transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.entry:hover{border-color:var(--brand);box-shadow:var(--shadow);transform:translateY(-3px);}
+.entry-head{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;}
+.entry-head h3{margin:0;font-size:1.05rem;color:var(--brand-dark);}
+.badge{
+  font-size:.72rem;padding:.15rem .6rem;border-radius:999px;font-weight:700;
+  background:var(--accent-light);color:var(--accent);
+}
+.entry p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+.entry-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.3rem;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;
+  font-size:.8rem;color:var(--ink-soft);cursor:pointer;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.mini-btn.liked{background:var(--brand);border-color:var(--brand);color:#fff;}
+.mini-btn.saved{background:var(--accent);border-color:var(--accent);color:#fff;}
+
+/* faq */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden;
+}
+.faq-item summary{
+  cursor:pointer;padding:.95rem 1.15rem;font-weight:600;font-size:.96rem;color:var(--brand-dark);
+  list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-item summary::-webkit-details-marker{display:none;}
+.faq-item summary::after{content:"＋";color:var(--accent);font-weight:700;transition:transform .2s;}
+.faq-item[open] summary::after{content:"－";}
+.faq-item .faq-body{padding:0 1.15rem 1.05rem;font-size:.92rem;color:var(--ink-soft);}
+
+/* comments */
+.comment-list{list-style:none;padding:0;margin:0 0 1rem;}
+.comment-list li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;margin-bottom:.7rem;
+}
+.comment-meta{display:flex;justify-content:space-between;gap:1rem;font-size:.8rem;color:var(--ink-soft);margin-bottom:.3rem;}
+.comment-meta strong{color:var(--brand-dark);}
+.comment-form{display:grid;gap:.6rem;}
+.comment-form textarea{
+  width:100%;min-height:88px;resize:vertical;border:1px solid var(--line);border-radius:12px;
+  padding:.8rem .9rem;font-family:inherit;font-size:.92rem;background:#fff;color:var(--ink);
+}
+.comment-form textarea:focus{outline:3px solid var(--brand-light);border-color:var(--brand);}
+
+/* footer */
+.site-footer{
+  background:linear-gradient(160deg,var(--brand-dark),#13332f);
+  color:#d7e8e5;padding:2.6rem 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2rem;}
+.site-footer h2,.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer p{font-size:.88rem;color:#b7d0cc;margin:0 0 .6rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.45rem;font-size:.88rem;}
+.site-footer a{color:#cfe3e0;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-top:1rem;
+  font-size:.8rem;color:#9fbcb8;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* toast & back to top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:80;width:2.9rem;height:2.9rem;
+  border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(47,111,106,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-dark);transform:translateY(-3px);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .search-box input{width:11rem;}
+}
+@media (max-width:768px){
+  html{font-size:15px;}
+  .nav-toggle{display:block;}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;}
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;align-items:stretch;padding:.5rem .8rem 1rem;}
+  .main-nav a{padding:.75rem .9rem;}
+  .grid-3,.grid-2,.split,.footer-grid{grid-template-columns:1fr;}
+  .split{gap:1.4rem;}
+  .filter-bar{flex-direction:column;align-items:stretch;}
+  .chip{align-self:flex-start;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+  section{padding:2.4rem 0;}
+  .hero-stats{gap:1.1rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"虫族之灌满军雌",
+  "alternateName":"虫族之灌满军雌专题站",
+  "url":"https://example.com/",
+  "description":"虫族之灌满军雌专题站，梳理军雌力量来源、虫族设定体系与故事创作手法，提供人物设定参考、情节解析与读者讨论。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"虫族之灌满军雌专题站",
+    "url":"https://example.com/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="虫族之灌满军雌 首页">
+      <span class="logo-mark" aria-hidden="true">虫</span>
+      <span>虫族之灌满军雌<small>世界观 · 人物 · 写作参考</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#core">核心设定</a></li>
+        <li><a href="#source">力量来源</a></li>
+        <li><a href="#notes">设定笔记</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#talk">读者讨论</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">虫族设定专题 · 2026 更新</span>
+        <h1>读懂<em>虫族之灌满军雌</em>：力量、身份与故事的平衡</h1>
+        <p class="lead">“虫族之灌满军雌”不是一句简单的标签，而是一整套关于力量获取、身份认同与族群秩序的世界观推演。本站围绕军雌的力量来源、虫族社会结构、角色成长弧光和叙事节奏，整理出一份可直接参考的创作与阅读指南。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#core">进入核心设定</a>
+          <a class="btn btn-ghost" href="#notes">浏览设定笔记</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6</strong><span>力量层级</span></div>
+          <div><strong>24</strong><span>设定条目</span></div>
+          <div><strong>3</strong><span>叙事支线</span></div>
+          <div><strong>12</strong><span>讨论话题</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=900&q=70" alt="军雌主题视觉图：冷色调光源下的甲壳质感与力量感构图" loading="lazy">
+        <figcaption>军雌主题视觉示意：冷调光源、甲壳质感与秩序感构图</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="core">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">CORE SETTING</span>
+        <h2>虫族之灌满军雌的三层核心设定</h2>
+        <p>任何以“虫族之灌满军雌”为核心展开的故事，都要先回答三个问题：军雌从哪来、凭什么强、强了之后承担什么。下面三层设定，构成整个题材最稳定的骨架。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="num">01 / 来源</span>
+          <h3>族群与个体</h3>
+          <p>虫族的个体并非凭空诞生，军雌往往与母巢、孵育序列、族群配额挂钩。设定时常把“军雌”写成族群筛选的结果：从大量孵化体中被挑出的高适应性个体。这一层决定了军雌不是孤勇者，而是族群意志的延伸，也让“灌满”这一意象有了制度层面的解释。</p>
+        </article>
+        <article class="card">
+          <span class="num">02 / 强度</span>
+          <h3>力量与代价</h3>
+          <p>军雌的力量通常呈现为外骨骼强度、代谢速率、神经反应和群体协同四个维度。真正让人记住的军雌，往往在强度之外还有明确代价：过度代谢导致寿命折损，或高频协同带来精神负荷。力量越大，代价越清晰，角色才立得住。</p>
+        </article>
+        <article class="card">
+          <span class="num">03 / 责任</span>
+          <h3>秩序与荣誉</h3>
+          <p>军雌的荣誉体系是题材的情感支点：军衔、战功、族群内的发言权，都要求军雌在关键节点上承担超出个体的责任。写军雌的战场，不如写军雌在荣耀与自我之间的取舍，这比单纯的战力描述更有回响。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="source" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=70" alt="军雌力量体系示意图：电路板般精密的结构象征虫族能量回路" loading="lazy">
+      </figure>
+      <div>
+        <span class="tag-line">POWER SYSTEM</span>
+        <h2>军雌力量来源的四种常见写法</h2>
+        <p>围绕“灌满”的力量充盈逻辑，虫族设定发展出四种较为成熟的解释路径，各有优缺点，可单独使用也可组合。</p>
+        <ul>
+          <li><strong>能量灌注型：</strong>以族群核心或母巢能量单元为源头，军雌通过吸收或灌注获得爆发力，优点是直观，缺点是容易变成数值比拼。</li>
+          <li><strong>协同增幅型：</strong>军雌之间形成共鸣网络，个体强度随编队规模上升。适合描写团队作战与军雌之间的默契。</li>
+          <li><strong>血脉稀缺型：</strong>强调稀有血统与基因序列的不可复制性，能制造天然的阶层冲突和身份焦虑。</li>
+          <li><strong>代价交换型：</strong>力量来自燃烧自身组织或精神冗余，每一次强化都要付出可感知的成本，最容易写出痛感。</li>
+        </ul>
+        <p>如果希望剧情更有层次，推荐以“协同增幅”为主、“代价交换”为辅：既保留军团作战的宏大感，也让每个军雌都有属于自己的损耗。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">SETTING NOTES</span>
+        <h2>虫族之灌满军雌设定笔记</h2>
+        <p>以下条目涵盖军雌的身份、装备、关系与剧情节点，可按标签筛选，也可直接搜索关键词。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="设定笔记筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="identity">身份</button>
+        <button class="chip" data-filter="gear">装备</button>
+        <button class="chip" data-filter="bond">关系</button>
+        <button class="chip" data-filter="plot">剧情</button>
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="noteSearch" placeholder="搜索军雌设定，如：外骨骼" aria-label="搜索设定笔记">
+        </label>
+      </div>
+      <p class="result-tip" id="resultTip">共 8 条设定笔记，点击标签或输入关键词进行筛选。</p>
+
+      <div class="grid grid-2" id="noteList">
+        <article class="entry" data-cat="identity" data-key="军雌 身份 编队 荣誉 军衔">
+          <div class="entry-head"><span class="badge">身份</span><h3>编队编号制</h3></div>
+          <p>军雌以编队编号代替本名登记录入族群档案，编号包含世代、任务序列与任务评级。编号既是荣耀的量化，也会成为压垮个体的沉重标签，适合用来写军雌对“名字”的执念。</p>
+        </article>
+        <article class="entry" data-cat="identity" data-key="军雌 筛选 孵化 适应性 族群">
+          <div class="entry-head"><span class="badge">身份</span><h3>筛选与淘汰机制</h3></div>
+          <p>从孵化体到军雌的筛选环节，是虫族设定里最具冲击力的部分。淘汰并不残酷地展示，而用记录表、配额、回收率等冷峻词汇间接呈现，反而更能体现族群秩序的硬度。</p>
+        </article>
+        <article class="entry" data-cat="gear" data-key="外骨骼 甲壳 装备 军雌 防御">
+          <div class="entry-head"><span class="badge">装备</span><h3>外骨骼与甲壳校准</h3></div>
+          <p>军雌的甲壳厚度与实际承受力经常不对等，因此出现“校准”概念：定期以模拟冲击测试外骨骼承压迫限。校准数据可作为剧情里的伏笔，也能自然引出军雌之间的比较与竞争。</p>
+        </article>
+        <article class="entry" data-cat="gear" data-key="能量 灌注 回路 装置 军雌">
+          <div class="entry-head"><span class="badge">装备</span><h3>能量灌注回路</h3></div>
+          <p>灌注装置通常由核心接口、传输管路与稳定器三部分组成。稳定器的存在，让“灌满”不再是蛮力式爆发，而是一次受控的、可被记录的能量调度，这一细节能显著提升设定的可信度。</p>
+        </article>
+        <article class="entry" data-cat="bond" data-key="军雌 关系 搭档 协同 信任 羁绊">
+          <div class="entry-head"><span class="badge">关系</span><h3>编队内的默契度</h3></div>
+          <p>协同增幅型力量体系里，默契度是可以量化的存在。默契度高的军雌编队，在关键时刻的反应延迟更短。把“默契”写成可训练、可损耗的指标，会让军雌之间的关系多一层实战味道。</p>
+        </article>
+        <article class="entry" data-cat="bond" data-key="军雌 族群 母巢 忠诚 归属">
+          <div class="entry-head"><span class="badge">关系</span><h3>母巢与个体归属</h3></div>
+          <p>母巢不只是能量源头，更是军雌的精神锚点。当一位军雌开始质疑母巢的指令，故事就获得了真正的戏剧张力。这类冲突适合安排在中段，作为整条故事线的转折。</p>
+        </article>
+        <article class="entry" data-cat="plot" data-key="军雌 战斗 剧情 战场 补给 断线">
+          <div class="entry-head"><span class="badge">剧情</span><h3>补给断线危机</h3></div>
+          <p>能量补给线中断，是军雌题材里最经典的危机模板。它同时考验战斗力、判断力和组织度，还能顺带展示军雌在缺乏灌注状态下的真实下限，为后续的爆发做铺垫。</p>
+        </article>
+        <article class="entry" data-cat="plot" data-key="军雌 牺牲 剧情 抉择 荣耀 结尾">
+          <div class="entry-head"><span class="badge">剧情</span><h3>荣耀与生存的抉择</h3></div>
+          <p>故事高潮处，军雌必须在“完成配额任务”与“保全编队”之间做出选择。选择本身没有标准答案，关键在于前文是否埋下足够的性格依据。写得好的抉择，会让读者反复回想军雌编号背后的那个人。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">NARRATIVE CRAFT</span>
+        <h2>让军雌人物立起来的三条叙事手法</h2>
+        <p>设定只是地基，人物才是让读者停留的理由。围绕虫族之灌满军雌，以下三种写法在节奏与情绪上都更稳定。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="num">手法一</span>
+          <h3>从损耗写起</h3>
+          <p>先写军雌身上那些不可逆的损耗，再写他们的强大。读者对角色力量的感知，往往来自代价的清晰度，而不是招式的华丽度。开篇一处旧伤、一段校准记录，就足以建立可信度。</p>
+        </article>
+        <article class="card">
+          <span class="num">手法二</span>
+          <h3>用制度制造冲突</h3>
+          <p>族群制度是天然的冲突发动机：配额、排名、编号、荣誉评定，每一条规则都可以成为角色的压力来源。把冲突放在制度与人性之间，比放在正邪对立之间更耐读。</p>
+        </article>
+        <article class="card">
+          <span class="num">手法三</span>
+          <h3>留白处理灌注</h3>
+          <p>力量灌满的过程不必写得过满。适当留白，用接口的微光、稳定器的嗡鸣、军雌呼吸节奏的变化去暗示，比直接罗列能量数值更有画面感，也更容易传递紧张情绪。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">FAQ</span>
+        <h2>关于虫族之灌满军雌的常见疑问</h2>
+        <p>以下问答整理自读者讨论与创作交流中最高频的问题，点击标题可展开查看。</p>
+      </div>
+
+      <details class="faq-item" open>
+        <summary>“灌满”在设定里到底指什么？</summary>
+        <div class="faq-body">在多数虫族设定中，“灌满”指能量灌注达到个体承载上限的状态，是战力峰值的一种描述。它既可以是战术选择，也可以是军雌的责任：一旦进入满载状态，就必须在时限内完成指定任务，否则溢出能量会损伤自身结构。</div>
+      </details>
+      <details class="faq-item">
+        <summary>军雌和普通虫族个体的区别在哪？</summary>
+        <div class="faq-body">主要有三点：一是经过筛选与训练，具备更高的能量承载上限；二是拥有编号与荣誉体系，行为受军规约束；三是与族群核心保持稳定连接，能够在协同网络中被调度。普通个体通常没有满载资格，也不承担军团级任务。</div>
+      </details>
+      <details class="faq-item">
+        <summary>为什么军雌的力量必须有代价？</summary>
+        <div class="faq-body">代价是让力量可被信任的关键。军雌如果只强不损，读者很快会失去紧张感；而当每一次满载都要消耗组织、精神冗余或服役年限时，战斗才有了重量，抉择才有意义。</div>
+      </details>
+      <details class="faq-item">
+        <summary>初写这个题材，应该先搭设定还是先写人物？</summary>
+        <div class="faq-body">建议先写一位军雌的“第一份校准记录”，再据此反推世界观。人物的承受力、编号、编队关系会自然带出族群制度与能量体系，比直接铺开宏大设定更容易保持前后一致。</div>
+      </details>
+    </div>
+  </section>
+
+  <section id="talk" style="background:#fff;border-top:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">DISCUSSION</span>
+        <h2>读者讨论区</h2>
+        <p>分享你对军雌设定的理解，或留下想看到的剧情方向。评论保存在本地浏览器，刷新后依然可见。</p>
+      </div>
+      <ul class="comment-list" id="commentList">
+        <li>
+          <div class="comment-meta"><strong>甲壳校准员</strong><span>2026-11-28</span></div>
+          <p>最打动我的是编队编号制，编号越短反而越危险，这个设定很有张力，适合写老兵的心理。</p>
+        </li>
+        <li>
+          <div class="comment-meta"><strong>协同延迟</strong><span>2026-12-01</span></div>
+          <p>把默契度写成可训练指标非常聪明，比单纯描写战友情深刻得多，也能自然引出配合失误的桥段。</p>
+        </li>
+      </ul>
+      <form class="comment-form" id="commentForm">
+        <label for="commentAuthor" style="font-size:.85rem;color:var(--ink-soft);">昵称</label>
+        <input id="commentAuthor" type="text" maxlength="20" placeholder="例如：灌注回路观察者" style="border:1px solid var(--line);border-radius:12px;padding:.7rem .9rem;font-size:.92rem;">
+        <label for="commentText" style="font-size:.85rem;color:var(--ink-soft);">评论内容</label>
+        <textarea id="commentText" maxlength="300" placeholder="说说你对军雌设定的看法……"></textarea>
+        <div>
+          <button type="submit" class="btn btn-primary">发表评论</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h2>虫族之灌满军雌 · 专题站</h2>
+        <p>专注军雌设定、虫族力量体系与故事结构的研究型站点。所有设定推演与案例均为创作参考，帮助写作者与读者建立清晰的题材认知。</p>
+        <p>站内内容持续更新，涵盖设定笔记、叙事手法与人物弧光分析。</p>
+      </div>
+      <div>
+        <h3>站点导航</h3>
+        <ul>
+          <li><a href="#core">核心设定</a></li>
+          <li><a href="#source">力量来源</a></li>
+          <li><a href="#notes">设定笔记</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>主题标签</h3>
+        <ul>
+          <li><a href="#notes">军雌设定</a></li>
+          <li><a href="#source">虫族力量体系</a></li>
+          <li><a href="#notes">编队与荣誉</a></li>
+          <li><a href="#talk">读者讨论</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 虫族之灌满军雌专题站 · 内容为创作参考与设定推演</span>
+      <span>更新日期：2026/12/3</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 导航高亮
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a[href^="#"]'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  function updateActive(){
+    var pos = window.scrollY + 120;
+    var current = sections[0];
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', current && a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  // 标签筛选 + 搜索
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var entries = Array.prototype.slice.call(document.querySelectorAll('#noteList .entry'));
+  var searchInput = document.getElementById('noteSearch');
+  var resultTip = document.getElementById('resultTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    entries.forEach(function(el){
+      var catOk = activeFilter === 'all' || el.dataset.cat === activeFilter;
+      var text = (el.textContent + ' ' + (el.dataset.key || '')).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      el.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultTip.textContent = visible === 0
+      ? '没有匹配的设定笔记，试试“外骨骼”“编队”或“灌注”。'
+      : '当前显示 ' + visible + ' 条设定笔记。';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞 / 收藏 状态切换
+  document.querySelectorAll('#noteList .entry').forEach(function(entry, idx){
+    var actions = document.createElement('div');
+    actions.className = 'entry-actions';
+
+    var likeBtn = document.createElement('button');
+    likeBtn.className = 'mini-btn like';
+    var baseLikes = 12 + idx * 7;
+    likeBtn.textContent = '👍 有用 ' + baseLikes;
+    likeBtn.addEventListener('click', function(){
+      var liked = likeBtn.classList.toggle('liked');
+      likeBtn.textContent = (liked ? '👍 已赞 ' : '👍 有用 ') + (liked ? baseLikes + 1 : baseLikes);
+    });
+
+    var saveBtn = document.createElement('button');
+    saveBtn.className = 'mini-btn save';
+    saveBtn.textContent = '☆ 收藏';
+    saveBtn.addEventListener('click', function(){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+
+    var copyBtn = document.createElement('button');
+    copyBtn.className = 'mini-btn copy';
+    copyBtn.textContent = '🔗 复制链接';
+    copyBtn.addEventListener('click', function(){
+      var url = location.href.split('#')[0] + '#notes';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); });
+      } else {
+        showToast('链接：' + url);
+      }
+    });
+
+    actions.appendChild(likeBtn);
+    actions.appendChild(saveBtn);
+    actions.appendChild(copyBtn);
+    entry.appendChild(actions);
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  // 评论发表
+  var commentForm = document.getElementById('commentForm');
+  var commentList = document.getElementById('commentList');
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var author = document.getElementById('commentAuthor').value.trim() || '匿名军雌观察者';
+    var text = document.getElementById('commentText').value.trim();
+    if(!text){
+      showToast('请先填写评论内容');
+      return;
+    }
+    var li = document.createElement('li');
+    var meta = document.createElement('div');
+    meta.className = 'comment-meta';
+    var nameEl = document.createElement('strong');
+    nameEl.textContent = author;
+    var timeEl = document.createElement('span');
+    var d = new Date();
+    timeEl.textContent = d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0');
+    meta.appendChild(nameEl); meta.appendChild(timeEl);
+    var p = document.createElement('p');
+    p.textContent = text;
+    li.appendChild(meta); li.appendChild(p);
+    commentList.insertBefore(li, commentList.firstChild);
+    commentForm.reset();
+    showToast('评论已发布');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
